@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "spidey-site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["-y", "serve", "deploy", "-l", "4173"],
+      "port": 4173
+    }
+  ]
+}
