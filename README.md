@@ -41,48 +41,8 @@ The heart of the site — five fully playable browser games, no installs needed:
 - **Google Fonts** — Anton, Bangers, Archivo, Press Start 2P
 - **DC Components** — Lightweight component system via `support.js`
 
----
-
-## 🚀 Getting Started
-
-### Run Locally
-
-```bash
-# Navigate to the deploy folder
-cd deploy
-
-# Start a local server
-python -m http.server 8080
-
-# Open in browser
-# http://localhost:8080
-```
-
-### Deploy to Netlify
-
-1. Go to [app.netlify.com](https://app.netlify.com)
-2. Click **Add new site** → **Deploy manually**
-3. Drag and drop the `deploy` folder
-4. Your site is live! 🎉
 
 ---
-
-## 📁 Project Structure
-
-```
-spyder-game/
-├── deploy/
-│   ├── index.html            # Entry point (redirects to Home.dc.html)
-│   ├── Home.dc.html          # Main website
-│   ├── support.js            # DC component runtime
-│   ├── spidey-game.js        # Game 01: Spidey Swing
-│   ├── spidey-quest.js       # Game 02: Spidey Quest
-│   ├── spidey-devil.js       # Game 03: Spidey Devil
-│   ├── spidey-run.js         # Game 04: Spidey Run
-│   ├── spidey-fight.js       # Game 05: Spidey Fight
-│   └── assets/               # Images, videos, and media
-└── README.md
-```
 
 ---
 
